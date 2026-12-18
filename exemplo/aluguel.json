@@ -1,0 +1,15 @@
+{
+  "rent_brl": 2400.0,
+  "deposit_months": 4,
+  "guarantees": [
+    "deposit",
+    "guarantor"
+  ],
+  "issues": [
+    "roof_leak",
+    "burned_lamp",
+    "broken_pipe"
+  ],
+  "notice_days_given": 15,
+  "adjustment_index": "IPCA"
+}
